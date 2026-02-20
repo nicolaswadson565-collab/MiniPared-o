@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;1,700&family=Montserrat:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Barlow Condensed", sans-serif;
+  --color-brand-green: #00a650;
+  --color-brand-green-dark: #008540;
+  --color-brand-green-light: #e6f6ee;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-[#333] font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px var(--color-neon-green);
+  }
+  .border-glow {
+    box-shadow: 0 0 15px var(--color-neon-green-dim);
+  }
+}
